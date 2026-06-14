@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: diarization
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
